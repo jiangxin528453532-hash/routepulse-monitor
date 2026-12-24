@@ -1,0 +1,9 @@
+{
+  "timezone": "Asia/Shanghai",
+  "peak_hours": [20, 22],
+  "interval_seconds": 30,
+  "timeout_seconds": 3,
+  "targets": [
+    {"label": "Local loopback (ICMP)", "host": "127.0.0.1", "method": "icmp"}
+  ]
+}
